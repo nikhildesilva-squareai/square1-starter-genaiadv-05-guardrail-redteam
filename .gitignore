@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+dataset/*.csv
+.pytest_cache/
+# Note: commit outputs/predictions.csv (it is a deliverable); ignore other build junk.
